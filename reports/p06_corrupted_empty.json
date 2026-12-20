@@ -1,0 +1,33 @@
+{
+  "document_id": "p06_corrupted_empty.pdf",
+  "modality": "pdf",
+  "status": "empty",
+  "total_integrity_risk": "NOT_EVALUATED",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "similarity_by_document": {},
+  "boilerplate_excluded_percentage": 0.0,
+  "ai_detection": {
+    "probability": null,
+    "method": "not evaluated"
+  },
+  "word_count": 0,
+  "warnings": [
+    "File is empty (0 bytes); skipped."
+  ],
+  "explanations": "File could not be evaluated: File is empty (0 bytes); skipped. Flag for manual review or ask for a re-upload.",
+  "engine": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "match_threshold": 0.8,
+    "vector_index": "faiss-flat-ip",
+    "speech_to_text": "faster-whisper/base",
+    "ai_estimator": "perplexity(distilgpt2) + stylometry",
+    "reference_corpus_documents": 4
+  }
+}

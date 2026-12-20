@@ -1,0 +1,43 @@
+{
+  "document_id": "d10_bharatbasket_answer_rohan.docx",
+  "modality": "docx",
+  "status": "ok",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 2.8
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "similarity_by_document": {},
+  "boilerplate_excluded_percentage": 46.7,
+  "ai_detection": {
+    "probability": 2.8,
+    "method": "perplexity(distilgpt2) + stylometry",
+    "features": {
+      "signal_burstiness": 0.508,
+      "signal_llm_phrases": 0.0,
+      "signal_personal_voice": 0.0,
+      "signal_vocabulary": 0.05,
+      "signal_perplexity": 0.0,
+      "sentence_length_cv": 0.447,
+      "stock_phrases_per_100w": 0.0,
+      "first_person_and_contractions_per_100w": 5.325,
+      "type_token_ratio": 0.71,
+      "perplexity": 149.794
+    }
+  },
+  "word_count": 304,
+  "warnings": [],
+  "explanations": "No meaningful overlap with other submissions. AI-generated text likelihood is low (3%); treat as an indicator, not proof. 47% of the document is shared template text (e.g. the case prompt) and was excluded from scoring.",
+  "engine": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "match_threshold": 0.8,
+    "vector_index": "faiss-flat-ip",
+    "speech_to_text": "faster-whisper/base",
+    "ai_estimator": "perplexity(distilgpt2) + stylometry",
+    "reference_corpus_documents": 4
+  }
+}

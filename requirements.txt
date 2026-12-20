@@ -1,0 +1,16 @@
+# Core pipeline
+numpy>=1.23
+pypdf>=4.0
+python-docx>=1.1
+scikit-learn>=1.2
+sentence-transformers>=2.6     # all-MiniLM-L6-v2 embeddings (pulls in torch)
+faster-whisper>=1.0            # speech-to-text for MP4 (bundles PyAV, no system ffmpeg needed)
+transformers>=4.38             # distilgpt2 perplexity for the AI-text estimate
+faiss-cpu>=1.7.4               # exact inner-product vector index
+# Dataset generation (scripts/build_sample_data.py)
+reportlab>=4.0,<4.3        # 4.3+ needs Python 3.10
+pillow>=9.0
+pyttsx3>=2.90
+imageio-ffmpeg>=0.4.9
+# Tests
+pytest>=7.0

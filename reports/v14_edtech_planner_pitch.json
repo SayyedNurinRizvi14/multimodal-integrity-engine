@@ -1,0 +1,32 @@
+{
+  "document_id": "v14_edtech_planner_pitch.mp4",
+  "modality": "mp4",
+  "status": "ok",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "similarity_by_document": {},
+  "boilerplate_excluded_percentage": 0.0,
+  "ai_detection": {
+    "probability": null,
+    "method": "insufficient text (< 80 words)",
+    "features": {}
+  },
+  "word_count": 54,
+  "warnings": [],
+  "explanations": "No meaningful overlap with other submissions. Text comes from an automatic speech transcript; timestamps locate each match.",
+  "engine": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "match_threshold": 0.8,
+    "vector_index": "faiss-flat-ip",
+    "speech_to_text": "faster-whisper/base",
+    "ai_estimator": "perplexity(distilgpt2) + stylometry",
+    "reference_corpus_documents": 4
+  }
+}

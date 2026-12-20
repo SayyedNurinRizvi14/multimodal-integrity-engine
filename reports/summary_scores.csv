@@ -1,0 +1,16 @@
+document,format,status,risk,peer_similarity_pct,external_similarity_pct,ai_generated_pct,boilerplate_pct
+d07_tulsi_mart_loyalty.docx,docx,ok,HIGH,85.1,0.0,7.2,0.0
+d08_tulsi_mart_rewards_rewritten.docx,docx,ok,HIGH,84.9,0.0,8.0,0.0
+d09_bharatbasket_answer_ishita.docx,docx,ok,LOW,0.0,0.0,2.5,48.5
+d10_bharatbasket_answer_rohan.docx,docx,ok,LOW,0.0,0.0,2.8,46.7
+d11_bharatbasket_answer_llm.docx,docx,ok,HIGH,0.0,0.0,93.7,41.9
+d12_canteen_food_waste_study.docx,docx,ok,LOW,0.0,0.0,2.1,0.0
+p01_bharatbasket_answer_aarav.pdf,pdf,ok,HIGH,40.4,0.0,3.0,32.7
+p02_bharatbasket_answer_kabir.pdf,pdf,ok,HIGH,77.6,0.0,1.3,48.3
+p03_ev_charging_market_note.pdf,pdf,ok,MEDIUM,31.7,0.0,8.3,0.0
+p04_solar_microgrids_term_paper.pdf,pdf,ok,HIGH,0.0,81.4,43.8,0.0
+p05_bharatbasket_answer_meher.pdf,pdf,ok,LOW,0.0,0.0,2.7,42.9
+p06_corrupted_empty.pdf,pdf,empty,NOT_EVALUATED,0.0,0.0,,0.0
+v13_ev_swapping_pitch.mp4,mp4,ok,HIGH,81.4,0.0,,0.0
+v14_edtech_planner_pitch.mp4,mp4,ok,LOW,0.0,0.0,,0.0
+v15_silent_pitch.mp4,mp4,no_speech,NOT_EVALUATED,0.0,0.0,,0.0

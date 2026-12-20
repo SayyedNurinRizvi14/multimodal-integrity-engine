@@ -1,0 +1,168 @@
+{
+  "engine": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "match_threshold": 0.8,
+    "vector_index": "faiss-flat-ip",
+    "speech_to_text": "faster-whisper/base",
+    "ai_estimator": "perplexity(distilgpt2) + stylometry",
+    "reference_corpus_documents": 4
+  },
+  "pairs": {
+    "pairs_considered": 78,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 75,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_pairs": [],
+    "missed_pairs": []
+  },
+  "external": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positives": []
+  },
+  "ai": {
+    "threshold": 50.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "scores": [
+      {
+        "document": "d07_tulsi_mart_loyalty.docx",
+        "ai_probability": 7.2,
+        "is_ai": false
+      },
+      {
+        "document": "d08_tulsi_mart_rewards_rewritten.docx",
+        "ai_probability": 8.0,
+        "is_ai": false
+      },
+      {
+        "document": "d09_bharatbasket_answer_ishita.docx",
+        "ai_probability": 2.5,
+        "is_ai": false
+      },
+      {
+        "document": "d10_bharatbasket_answer_rohan.docx",
+        "ai_probability": 2.8,
+        "is_ai": false
+      },
+      {
+        "document": "d11_bharatbasket_answer_llm.docx",
+        "ai_probability": 93.7,
+        "is_ai": true
+      },
+      {
+        "document": "d12_canteen_food_waste_study.docx",
+        "ai_probability": 2.1,
+        "is_ai": false
+      },
+      {
+        "document": "p01_bharatbasket_answer_aarav.pdf",
+        "ai_probability": 3.0,
+        "is_ai": false
+      },
+      {
+        "document": "p02_bharatbasket_answer_kabir.pdf",
+        "ai_probability": 1.3,
+        "is_ai": false
+      },
+      {
+        "document": "p03_ev_charging_market_note.pdf",
+        "ai_probability": 8.3,
+        "is_ai": false
+      },
+      {
+        "document": "p04_solar_microgrids_term_paper.pdf",
+        "ai_probability": 43.8,
+        "is_ai": false
+      },
+      {
+        "document": "p05_bharatbasket_answer_meher.pdf",
+        "ai_probability": 2.7,
+        "is_ai": false
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "scenario": "1. Cross-modal duplication",
+      "passed": true,
+      "detail": "matched p03 (cosine 0.997) at video 00:00:04 - 00:00:26 -> PDF page 1"
+    },
+    {
+      "scenario": "2. Paraphrased content",
+      "passed": true,
+      "detail": "cosine 0.911 vs word-trigram Jaccard 0.02 (paraphrase); 84.9% of d08 matched"
+    },
+    {
+      "scenario": "3. Corrupted / empty submissions",
+      "passed": true,
+      "detail": "p06_corrupted_empty.pdf: empty, v15_silent_pitch.mp4: no_speech; all other files processed"
+    },
+    {
+      "scenario": "4. Benign common formatting",
+      "passed": true,
+      "detail": "p05: peer 0.0%, template excluded 42.9%; d09: peer 0.0%, template excluded 48.5%; d10: peer 0.0%, template excluded 46.7%; d11: peer 0.0%, template excluded 41.9%"
+    },
+    {
+      "scenario": "5. Multi-document batch",
+      "passed": true,
+      "detail": "15/15 files have JSON+MD reports"
+    }
+  ],
+  "sweep": [
+    {
+      "threshold": 0.7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "paraphrase": true,
+      "cross_modal": true
+    },
+    {
+      "threshold": 0.75,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "paraphrase": true,
+      "cross_modal": true
+    },
+    {
+      "threshold": 0.8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "paraphrase": true,
+      "cross_modal": true
+    },
+    {
+      "threshold": 0.85,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "paraphrase": true,
+      "cross_modal": true
+    },
+    {
+      "threshold": 0.9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "paraphrase": true,
+      "cross_modal": true
+    }
+  ]
+}
